@@ -5,3 +5,4 @@ websockets
 numpy
 scikit-learn
 python-multipart
+aiosqlite
